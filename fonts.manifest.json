@@ -581,6 +581,133 @@
     ]
   },
   {
+    "slug": "joys-peyda",
+    "group": "persian",
+    "css": "fonts/joys-peyda/joys-peyda.css",
+    "families": [
+      {
+        "family": "JoysPeyda",
+        "weights": [
+          100,
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800,
+          900
+        ],
+        "weight_range": null,
+        "stretch_range": null,
+        "files": [
+          {
+            "weight": "100",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-100.woff2"
+          },
+          {
+            "weight": "200",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-200.woff2"
+          },
+          {
+            "weight": "300",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-300.woff2"
+          },
+          {
+            "weight": "400",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-400.woff2"
+          },
+          {
+            "weight": "500",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-500.woff2"
+          },
+          {
+            "weight": "600",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-600.woff2"
+          },
+          {
+            "weight": "700",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-700.woff2"
+          },
+          {
+            "weight": "800",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-800.woff2"
+          },
+          {
+            "weight": "900",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-900.woff2"
+          }
+        ]
+      },
+      {
+        "family": "JoysPeydaFaNum",
+        "weights": [
+          100,
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800,
+          900
+        ],
+        "weight_range": null,
+        "stretch_range": null,
+        "files": [
+          {
+            "weight": "100",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-fanum-100.woff2"
+          },
+          {
+            "weight": "200",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-fanum-200.woff2"
+          },
+          {
+            "weight": "300",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-fanum-300.woff2"
+          },
+          {
+            "weight": "400",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-fanum-400.woff2"
+          },
+          {
+            "weight": "500",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-fanum-500.woff2"
+          },
+          {
+            "weight": "600",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-fanum-600.woff2"
+          },
+          {
+            "weight": "700",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-fanum-700.woff2"
+          },
+          {
+            "weight": "800",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-fanum-800.woff2"
+          },
+          {
+            "weight": "900",
+            "url": "fonts/joys-peyda/woff2/joys-peyda-fanum-900.woff2"
+          }
+        ]
+      }
+    ],
+    "classes": [
+      {
+        "class": "font-peyda",
+        "font_family": "JoysPeyda",
+        "is_base": true
+      },
+      {
+        "class": "font-peyda-fanum",
+        "font_family": "JoysPeydaFaNum",
+        "is_base": true
+      }
+    ]
+  },
+  {
     "slug": "joys-tahrir",
     "group": "persian",
     "css": "fonts/joys-tahrir/joys-tahrir.css",

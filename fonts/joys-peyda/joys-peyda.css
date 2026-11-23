@@ -1,0 +1,136 @@
+@font-face {
+    font-family: 'JoysPeyda';
+    src: url('./woff2/joys-peyda-100.woff2') format('woff2');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeyda';
+    src: url('./woff2/joys-peyda-200.woff2') format('woff2');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeyda';
+    src: url('./woff2/joys-peyda-300.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeyda';
+    src: url('./woff2/joys-peyda-400.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeyda';
+    src: url('./woff2/joys-peyda-500.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeyda';
+    src: url('./woff2/joys-peyda-600.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeyda';
+    src: url('./woff2/joys-peyda-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeyda';
+    src: url('./woff2/joys-peyda-800.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeyda';
+    src: url('./woff2/joys-peyda-900.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeydaFaNum';
+    src: url('./woff2/joys-peyda-fanum-100.woff2') format('woff2');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeydaFaNum';
+    src: url('./woff2/joys-peyda-fanum-200.woff2') format('woff2');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeydaFaNum';
+    src: url('./woff2/joys-peyda-fanum-300.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeydaFaNum';
+    src: url('./woff2/joys-peyda-fanum-400.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeydaFaNum';
+    src: url('./woff2/joys-peyda-fanum-500.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeydaFaNum';
+    src: url('./woff2/joys-peyda-fanum-600.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeydaFaNum';
+    src: url('./woff2/joys-peyda-fanum-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeydaFaNum';
+    src: url('./woff2/joys-peyda-fanum-800.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysPeydaFaNum';
+    src: url('./woff2/joys-peyda-fanum-900.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+.font-peyda {
+    font-family: 'JoysPeyda', sans-serif;
+    font-weight: 400;
+}
+
+.font-peyda-fanum {
+    font-family: 'JoysPeydaFaNum', sans-serif;
+    font-weight: 400;
+}

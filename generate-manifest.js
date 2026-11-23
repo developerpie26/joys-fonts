@@ -138,6 +138,7 @@ function main() {
       'joys-iran-sans-x',
       'joys-iran-yekan-x',
       'joys-kalameh',
+      'joys-peyda',
       'joys-morabba',
       'joys-tahrir',
       'joys-yekan-bakh',
