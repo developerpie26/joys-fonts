@@ -2,7 +2,7 @@
 /**
  * Joys Fonts Installer CLI
  * Usage: 
- *   npx joys-fonts [command] [options]
+ *   npx github:developerpie26/joys-fonts [command] [options]
  *   node bin/cli.js [command] [options]
  * 
  * Commands:
@@ -71,7 +71,7 @@ function printHelp() {
 \x1b[35m=======================================\x1b[0m
 
 Usage:
-  npx joys-fonts [command] [options]
+  npx github:developerpie26/joys-fonts [command] [options]
 
 Commands:
   \x1b[32madd <font-slug>\x1b[0m  Install a specific font
@@ -84,9 +84,9 @@ Options:
   \x1b[33m-y, --yes\x1b[0m          Auto-confirm with default options
 
 Examples:
-  npx joys-fonts add joys-iran-sans-x
-  pnpm dlx joys-fonts list
-  yarn dlx joys-fonts add joys-kalameh --yes
+  npx github:developerpie26/joys-fonts add joys-iran-sans-x
+  pnpm dlx github:developerpie26/joys-fonts list
+  npx github:developerpie26/joys-fonts add joys-kalameh --yes
 `);
 }
 
@@ -150,7 +150,7 @@ async function main() {
   const fontEntry = manifest.find(f => f.slug === slug);
   if (!fontEntry) {
     console.error(`\x1b[31m❌ Font slug "${slug}" not found in manifest.\x1b[0m`);
-    console.log(`Run \x1b[32mnpx joys-fonts list\x1b[0m to see all available fonts.`);
+    console.log(`Run \x1b[32mnpx github:developerpie26/joys-fonts list\x1b[0m to see all available fonts.`);
     rl.close();
     process.exit(1);
   }

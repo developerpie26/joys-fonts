@@ -17,32 +17,22 @@ Instead of manual setup or adding the entire font collection as a dependency, th
 
 ## Installation & Usage
 
-You don't need to install this package. You can run the installer CLI in the root of your project using your preferred package manager:
+You don't need to install this package. You can run the installer CLI in the root of your project straight from GitHub (no npm registry, no publish, no tokens). Every push to `main` is immediately the latest version:
 
 ### npm
 ```bash
-npx joys-fonts@latest add <font-slug>
+npx github:developerpie26/joys-fonts add <font-slug>
 ```
 
 ### pnpm
 ```bash
-pnpm dlx joys-fonts@latest add <font-slug>
-```
-
-### yarn
-```bash
-yarn dlx joys-fonts@latest add <font-slug>
-```
-
-### bun
-```bash
-bunx joys-fonts@latest add <font-slug>
+pnpm dlx github:developerpie26/joys-fonts add <font-slug>
 ```
 
 For example, to install the `joys-iran-sans-x` font using pnpm:
 
 ```bash
-pnpm dlx joys-fonts@latest add joys-iran-sans-x
+pnpm dlx github:developerpie26/joys-fonts add joys-iran-sans-x
 ```
 
 ### Options
@@ -50,7 +40,7 @@ pnpm dlx joys-fonts@latest add joys-iran-sans-x
 The CLI can be run non-interactively using options for automation and CI/CD:
 
 ```bash
-npx joys-fonts@latest add <font-slug> [options]
+npx github:developerpie26/joys-fonts add <font-slug> [options]
 ```
 
 - `-d, --dest <path>`: Specify the directory where the font files should be copied.
@@ -61,7 +51,7 @@ npx joys-fonts@latest add <font-slug> [options]
 
 ## How It Works
 
-When you run `npx joys-fonts add joys-iran-sans-x`, the CLI will:
+When you run `npx github:developerpie26/joys-fonts add joys-iran-sans-x`, the CLI will:
 1. Copy the font's WOFF2 files and its stylesheet (`joys-iran-sans-x.css`) to your project (e.g., `./src/fonts/joys-iran-sans-x`).
 2. Inject the stylesheet `@import` at the top of your global CSS:
    ```css

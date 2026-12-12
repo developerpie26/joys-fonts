@@ -198,20 +198,12 @@
                                 class="px-4 py-2 text-xs font-bold border-b-2 border-brand-500 text-brand-400">pnpm</button>
                             <button onclick="toggleDocTab('doc-npm')" id="btn-doc-npm"
                                 class="px-4 py-2 text-xs font-bold border-b-2 border-transparent text-slate-400 hover:text-slate-200">npm</button>
-                            <button onclick="toggleDocTab('doc-yarn')" id="btn-doc-yarn"
-                                class="px-4 py-2 text-xs font-bold border-b-2 border-transparent text-slate-400 hover:text-slate-200">yarn</button>
-                            <button onclick="toggleDocTab('doc-bun')" id="btn-doc-bun"
-                                class="px-4 py-2 text-xs font-bold border-b-2 border-transparent text-slate-400 hover:text-slate-200">bun</button>
                         </div>
 
                         <div class="relative bg-slate-950 border border-slate-850 p-4 rounded-xl font-mono text-sm">
-                            <div id="code-doc-pnpm" class="doc-code-block block text-emerald-400">pnpm dlx joys-fonts
+                            <div id="code-doc-pnpm" class="doc-code-block block text-emerald-400">pnpm dlx github:developerpie26/joys-fonts
                                 add joys-vazir</div>
-                            <div id="code-doc-npm" class="doc-code-block hidden text-emerald-400">npx joys-fonts add
-                                joys-vazir</div>
-                            <div id="code-doc-yarn" class="doc-code-block hidden text-emerald-400">yarn dlx joys-fonts
-                                add joys-vazir</div>
-                            <div id="code-doc-bun" class="doc-code-block hidden text-emerald-400">bunx joys-fonts add
+                            <div id="code-doc-npm" class="doc-code-block hidden text-emerald-400">npx github:developerpie26/joys-fonts add
                                 joys-vazir</div>
 
                             <button onclick="copyDocCommand()"
@@ -263,7 +255,7 @@
                             View llm.txt
                         </a>
                         <span class="text-xs text-slate-400">
-                            Provide <code class="text-slate-300">https://danialzadrafiee.github.io/joys-fonts/llm.txt</code> to your AI agent so it can automatically read, download, and configure any Persian font in your project.
+                            Provide <code class="text-slate-300">https://developerpie26.github.io/joys-fonts/llm.txt</code> to your AI agent so it can automatically read, download, and configure any Persian font in your project.
                         </span>
                     </div>
                 </div>
@@ -385,21 +377,12 @@
                                 class="px-3 py-1.5 text-xs font-bold border-b-2 border-brand-500 text-brand-400">pnpm</button>
                             <button onclick="toggleModalInstallTab('modal-npm')" id="btn-modal-npm"
                                 class="px-3 py-1.5 text-xs font-bold border-b-2 border-transparent text-slate-400 hover:text-slate-200">npm</button>
-                            <button onclick="toggleModalInstallTab('modal-yarn')" id="btn-modal-yarn"
-                                class="px-3 py-1.5 text-xs font-bold border-b-2 border-transparent text-slate-400 hover:text-slate-200">yarn</button>
-                            <button onclick="toggleModalInstallTab('modal-bun')" id="btn-modal-bun"
-                                class="px-3 py-1.5 text-xs font-bold border-b-2 border-transparent text-slate-400 hover:text-slate-200">bun</button>
                         </div>
 
                         <div class="relative bg-slate-950 border border-slate-850 p-4 rounded-xl font-mono text-xs">
-                            <div id="code-modal-pnpm" class="modal-code-block block text-emerald-400">pnpm dlx
-                                joys-fonts add joys-iran-sans-x</div>
-                            <div id="code-modal-npm" class="modal-code-block hidden text-emerald-400">npx joys-fonts add
+                            <div id="code-modal-pnpm" class="modal-code-block block text-emerald-400">pnpm dlx github:developerpie26/joys-fonts add joys-iran-sans-x</div>
+                            <div id="code-modal-npm" class="modal-code-block hidden text-emerald-400">npx github:developerpie26/joys-fonts add
                                 joys-iran-sans-x</div>
-                            <div id="code-modal-yarn" class="modal-code-block hidden text-emerald-400">yarn dlx
-                                joys-fonts add joys-iran-sans-x</div>
-                            <div id="code-modal-bun" class="modal-code-block hidden text-emerald-400">bunx joys-fonts
-                                add joys-iran-sans-x</div>
 
                             <button onclick="copyModalInstallCommand()"
                                 class="absolute right-3 top-3 bg-slate-900 border border-slate-800 hover:bg-slate-800 text-slate-300 text-xs px-2 py-1 rounded-lg active:scale-95 transition">
@@ -568,7 +551,7 @@
             document.querySelectorAll(".doc-code-block").forEach(b => b.classList.add("hidden"));
             document.getElementById(`code-${tabId}`).classList.remove("hidden");
 
-            const managers = ['pnpm', 'npm', 'yarn', 'bun'];
+            const managers = ['pnpm', 'npm'];
             managers.forEach(m => {
                 const btn = document.getElementById(`btn-doc-${m}`);
                 if (`doc-${m}` === tabId) {
@@ -754,7 +737,7 @@
             document.querySelectorAll(".modal-code-block").forEach(b => b.classList.add("hidden"));
             document.getElementById(`code-${tabId}`).classList.remove("hidden");
 
-            const managers = ['pnpm', 'npm', 'yarn', 'bun'];
+            const managers = ['pnpm', 'npm'];
             managers.forEach(m => {
                 const btn = document.getElementById(`btn-modal-${m}`);
                 if (`modal-${m}` === tabId) {
@@ -797,14 +780,12 @@
             const slug = entry.slug;
 
             // Build code blocks based on active manager
-            const managers = ['pnpm', 'npm', 'yarn', 'bun'];
+            const managers = ['pnpm', 'npm'];
             managers.forEach(m => {
                 const codeDiv = document.getElementById(`code-modal-${m}`);
                 let dlCommand = '';
-                if (m === 'pnpm') dlCommand = `pnpm dlx joys-fonts add ${slug}`;
-                if (m === 'npm') dlCommand = `npx joys-fonts add ${slug}`;
-                if (m === 'yarn') dlCommand = `yarn dlx joys-fonts add ${slug}`;
-                if (m === 'bun') dlCommand = `bunx joys-fonts add ${slug}`;
+                if (m === 'pnpm') dlCommand = `pnpm dlx github:developerpie26/joys-fonts add ${slug}`;
+                if (m === 'npm') dlCommand = `npx github:developerpie26/joys-fonts add ${slug}`;
                 codeDiv.textContent = dlCommand;
             });
 

@@ -164,33 +164,27 @@ function main() {
 Joys Fonts is a modern Persian and English web fonts repository and CLI installer specifically optimized for Tailwind CSS (targeting Tailwind CSS v4+).
 Instead of manual setups or installing bloated dependencies, it offers a lightweight CLI utility and static CSS/WOFF2 font assets ready for direct consumption.
 
-- Main Catalog: https://danialzadrafiee.github.io/joys-fonts/
-- Manifest File: https://danialzadrafiee.github.io/joys-fonts/fonts.manifest.json
+- Main Catalog: https://developerpie26.github.io/joys-fonts/
+- Manifest File: https://developerpie26.github.io/joys-fonts/fonts.manifest.json
 
 ---
 
 ## Installation & Usage
 
-You do not need to install this package. You can run the installer CLI in the root of your project using any JavaScript package manager:
+You do not need to install this package. You can run the installer CLI in the root of your project straight from GitHub (no npm registry, no publish, no tokens). Every push to `main` is immediately the latest version:
 
 \`\`\`bash
 # Using npm
-npx joys-fonts@latest add <font-slug>
+npx github:developerpie26/joys-fonts add <font-slug>
 
 # Using pnpm
-pnpm dlx joys-fonts@latest add <font-slug>
-
-# Using yarn
-yarn dlx joys-fonts@latest add <font-slug>
-
-# Using bun
-bunx joys-fonts@latest add <font-slug>
+pnpm dlx github:developerpie26/joys-fonts add <font-slug>
 \`\`\`
 
 ### CLI Options
 
 \`\`\`bash
-npx joys-fonts@latest add <font-slug> [options]
+npx github:developerpie26/joys-fonts add <font-slug> [options]
 \`\`\`
 
 - \`-d, --dest <path>\`: Specify directory where font files should be copied (default: \`./src/fonts/<font-slug>\`).
@@ -201,7 +195,7 @@ npx joys-fonts@latest add <font-slug> [options]
 
 ## How It Works (For AI Agents)
 
-When you run \`npx joys-fonts@latest add <font-slug> -y\`, the CLI:
+When you run \`npx github:developerpie26/joys-fonts add <font-slug> -y\`, the CLI:
 1. Copies the WOFF2 files and its stylesheet to the target project (e.g., \`./src/fonts/<font-slug>\`).
 2. Injects the stylesheet \`@import\` at the top of your global CSS:
    \`\`\`css
@@ -222,7 +216,7 @@ If you prefer to manually import the fonts or download them without using the CL
 
 \`\`\`css
 /* Example of direct web import */
-@import url("https://danialzadrafiee.github.io/joys-fonts/fonts/<font-slug>/<font-slug>.css");
+@import url("https://developerpie26.github.io/joys-fonts/fonts/<font-slug>/<font-slug>.css");
 \`\`\`
 
 `;
@@ -255,7 +249,7 @@ If a user asks you to install a font from Joys Fonts in their project:
 2. Identify the global CSS stylesheet of the project (usually \`src/index.css\`, \`src/app.css\`, \`app/globals.css\`, or \`styles.css\`).
 3. Run the installer CLI using the appropriate package manager (preferring the one used in the project, e.g. \`pnpm\`, \`npm\`):
    \`\`\`bash
-   pnpm dlx joys-fonts@latest add <font-slug> --css <path-to-css> -y
+   pnpm dlx github:developerpie26/joys-fonts add <font-slug> --css <path-to-css> -y
    \`\`\`
    *(Tip: Use \`-y\` to skip interactive prompts).*
 4. Once completed, use the corresponding Tailwind CSS utility class (e.g. \`font-iran-sans-x\`) in the elements/components as requested.

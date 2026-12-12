@@ -1,6 +1,6 @@
 {
   "name": "joys-fonts",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Persian web fonts installer for Tailwind CSS projects",
   "type": "module",
   "main": "./src/index.js",
@@ -10,8 +10,7 @@
   },
   "scripts": {
     "build": "node generate-manifest.js",
-    "test": "node test/cli.test.js",
-    "deploy": "node bin/deploy.js"
+    "test": "node test/cli.test.js"
   },
   "files": [
     "bin",
@@ -31,5 +30,6 @@
     "cli"
   ],
   "author": "joys",
+  "repository": "github:developerpie26/joys-fonts",
   "license": "MIT"
 }
