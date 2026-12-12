@@ -1,0 +1,26 @@
+/* SF Arabic: variable font, axes wght 1-1000 (default 400) and opsz 17-80 (applied automatically by the browser). */
+@font-face {
+    font-family: 'JoysSfArabic';
+    src: url('./woff2/joys-sf-arabic-vf.woff2') format('woff2-variations'),
+         url('./woff2/joys-sf-arabic-vf.woff2') format('woff2');
+    font-weight: 1 1000;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JoysSfArabicRounded';
+    src: url('./woff2/joys-sf-arabic-rounded-vf.woff2') format('woff2-variations'),
+         url('./woff2/joys-sf-arabic-rounded-vf.woff2') format('woff2');
+    font-weight: 1 1000;
+    font-style: normal;
+    font-display: swap;
+}
+
+.font-sf-arabic {
+    font-family: 'JoysSfArabic', sans-serif;
+    font-weight: 400;
+}
+.font-sf-arabic-rounded {
+    font-family: 'JoysSfArabicRounded', sans-serif;
+    font-weight: 400;
+}

@@ -135,6 +135,7 @@ function main() {
     const [families, classes] = parseCss(cssPath);
 
     const PERSIAN_SLUGS = [
+      'joys-sf-arabic',
       'joys-iran-sans-x',
       'joys-iran-yekan-x',
       'joys-kalameh',
@@ -171,7 +172,7 @@ Instead of manual setups or installing bloated dependencies, it offers a lightwe
 
 ## Installation & Usage
 
-You do not need to install this package. You can run the installer CLI in the root of your project straight from GitHub (no npm registry, no publish, no tokens). Every push to `main` is immediately the latest version:
+You do not need to install this package. You can run the installer CLI in the root of your project straight from GitHub (no npm registry, no publish, no tokens). Every push to \`main\` is immediately the latest version:
 
 \`\`\`bash
 # Using npm

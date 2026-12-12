@@ -708,6 +708,55 @@
     ]
   },
   {
+    "slug": "joys-sf-arabic",
+    "group": "persian",
+    "css": "fonts/joys-sf-arabic/joys-sf-arabic.css",
+    "families": [
+      {
+        "family": "JoysSfArabic",
+        "weights": null,
+        "weight_range": [
+          1,
+          1000
+        ],
+        "stretch_range": null,
+        "files": [
+          {
+            "weight": "1 1000",
+            "url": "fonts/joys-sf-arabic/woff2/joys-sf-arabic-vf.woff2"
+          }
+        ]
+      },
+      {
+        "family": "JoysSfArabicRounded",
+        "weights": null,
+        "weight_range": [
+          1,
+          1000
+        ],
+        "stretch_range": null,
+        "files": [
+          {
+            "weight": "1 1000",
+            "url": "fonts/joys-sf-arabic/woff2/joys-sf-arabic-rounded-vf.woff2"
+          }
+        ]
+      }
+    ],
+    "classes": [
+      {
+        "class": "font-sf-arabic",
+        "font_family": "JoysSfArabic",
+        "is_base": true
+      },
+      {
+        "class": "font-sf-arabic-rounded",
+        "font_family": "JoysSfArabicRounded",
+        "is_base": true
+      }
+    ]
+  },
+  {
     "slug": "joys-tahrir",
     "group": "persian",
     "css": "fonts/joys-tahrir/joys-tahrir.css",

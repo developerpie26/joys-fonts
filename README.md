@@ -83,6 +83,7 @@ The following fonts are packaged and available for installation:
 - `joys-kalameh`
 - `joys-morabba`
 - `joys-peyda`
+- `joys-sf-arabic`
 - `joys-tahrir`
 - `joys-vazir`
 - `joys-yekan-bakh`
